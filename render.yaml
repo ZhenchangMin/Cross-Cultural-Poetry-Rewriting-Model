@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cross-cultural-poetry
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: deploy-render-free
+    dockerContext: ./web
+    dockerfilePath: ./web/Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: off
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false

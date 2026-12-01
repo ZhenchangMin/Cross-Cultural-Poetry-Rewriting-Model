@@ -1,0 +1,14 @@
+**
+!poem/
+!poem/pom.xml
+!poem/src/
+!poem/src/**
+!vue-poem-project/
+!vue-poem-project/package*.json
+!vue-poem-project/*.config.js
+!vue-poem-project/jsconfig.json
+!vue-poem-project/.eslintrc.js
+!vue-poem-project/public/
+!vue-poem-project/public/**
+!vue-poem-project/src/
+!vue-poem-project/src/**

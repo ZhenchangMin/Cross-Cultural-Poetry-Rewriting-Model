@@ -320,7 +320,8 @@ public class PoemService {
         headers.setBearerAuth(apiKey);
 
         Map<String, Object> body = new HashMap<>();
-        body.put("model", "deepseek-chat");
+        body.put("model", "deepseek-flash");
+        body.put("thinking", Map.of("type", "disabled"));
         body.put("messages", List.of(
                 Map.of("role", "system", "content",
                         "你是基于韦努蒂（Venuti, 1995）异化/归化理论框架的跨文化诗歌转写专家。" +

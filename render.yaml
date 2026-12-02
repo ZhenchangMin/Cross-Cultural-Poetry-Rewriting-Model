@@ -9,6 +9,8 @@ services:
     dockerfilePath: ./web/Dockerfile
     healthCheckPath: /
     autoDeployTrigger: off
+    domains:
+      - poem-bridge.cn
     envVars:
       - key: DEEPSEEK_API_KEY
         sync: false
